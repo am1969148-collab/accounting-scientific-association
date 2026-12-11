@@ -4,76 +4,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>انجمن علمی حسابداری</title>
+<title>انجمن علمی حسابداری دانشگاه ملی مهارت</title>
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Tahoma, sans-serif;
-  background: #f4f6fa;
-  color: #17243b;
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,sans-serif;
+background:#f4f6fa;
+color:#183454;
+line-height:2;
 }
-header {
-  background: #102b50;
-  color: white;
-  padding: 28px 15px;
-  text-align: center;
+header{
+background:#102b50;
+color:white;
+text-align:center;
+padding:25px 15px;
 }
-header h1 { margin: 0 0 12px; }
-nav {
-  background: #183d68;
-  padding: 15px;
-  text-align: center;
+.logo{
+width:130px;
+height:130px;
+object-fit:contain;
+background:white;
+border-radius:15px;
+padding:5px;
 }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 12px;
+nav{
+background:#183d68;
+padding:12px;
+text-align:center;
+position:sticky;
+top:0;
 }
-.hero {
-  padding: 65px 20px;
-  text-align: center;
-  background: linear-gradient(135deg,#102b50,#2675a8);
-  color: white;
+nav a{
+color:white;
+text-decoration:none;
+margin:8px;
+font-size:14px;
 }
-.hero h2 { font-size: 30px; }
-.hero p { line-height: 2; }
-.container {
-  max-width: 1000px;
-  margin: 35px auto;
-  padding: 15px;
+.hero{
+background:linear-gradient(135deg,#102b50,#2675a8);
+color:white;
+text-align:center;
+padding:65px 15px;
 }
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 18px;
+.hero h2{font-size:27px}
+.hero p{color:#f3d58c}
+.container{
+max-width:1100px;
+margin:35px auto;
+padding:15px;
 }
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 3px 14px #00000012;
-  text-align: center;
+.section-title{
+border-right:5px solid #d5a333;
+padding-right:12px;
 }
-footer {
-  background: #102b50;
-  color: white;
-  text-align: center;
-  padding: 22px;
-  margin-top: 40px;
+.people,.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.person,.card{
+background:white;
+padding:25px;
+border-radius:14px;
+text-align:center;
+box-shadow:0 4px 15px #00000012;
+border-bottom:3px solid #d5a333;
+}
+.avatar{
+font-size:35px;
+background:#e9eff7;
+border-radius:50%;
+width:70px;
+height:70px;
+margin:auto;
+}
+.role{color:#a67b20;font-size:14px}
+.card h3{color:#173e69}
+footer{
+background:#102b50;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:45px;
+}
+footer p{margin:5px}
+@media(max-width:600px){
+.hero h2{font-size:21px}
+nav a{display:inline-block;margin:4px}
 }
 </style>
 </head>
 <body>
 
 <header>
+<img src="logo.jpg" class="logo" alt="لوگوی انجمن">
 <h1>انجمن علمی حسابداری</h1>
-<p>دانشگاه ملی مهارت – واحد تبریز</p>
+<p>دانشگاه ملی مهارت – واحد استانی آذربایجان شرقی</p>
 </header>
 
 <nav>
 <a href="#">صفحه اصلی</a>
 <a href="#about">درباره ما</a>
+<a href="#management">مدیریت انجمن</a>
+<a href="#news">اخبار</a>
 <a href="#activities">فعالیت‌ها</a>
 <a href="#contact">ارتباط با ما</a>
 </nav>
@@ -84,28 +118,62 @@ footer {
 </section>
 
 <div class="container" id="about">
-<h2>درباره انجمن</h2>
-<p>انجمن علمی حسابداری با هدف ارتقای سطح علمی، آموزشی و مهارتی دانشجویان و ایجاد بستری برای رشد و شکوفایی استعدادهای علمی فعالیت می‌کند.</p>
+<h2 class="section-title">درباره انجمن</h2>
+<p>
+انجمن علمی حسابداری با هدف ارتقای سطح علمی،
+آموزشی و مهارتی دانشجویان و ایجاد بستری برای
+رشد استعدادها و توسعه فعالیت‌های علمی فعالیت می‌کند.
+</p>
 
-<h2 id="activities">بخش‌های انجمن</h2>
+<h2 class="section-title" id="management">مدیریت و مشاور انجمن</h2>
+<div class="people">
+
+<div class="person">
+<div class="avatar">👤</div>
+<h3>محمد امیری</h3>
+<p class="role">دبیر انجمن علمی حسابداری</p>
+</div>
+
+<div class="person">
+<div class="avatar">🎓</div>
+<h3>سرکار خانم المیرا شهامی‌فر</h3>
+<p class="role">استاد مشاور انجمن</p>
+</div>
+
+</div>
+
+<h2 class="section-title" id="news">اخبار و اطلاعیه‌ها</h2>
 <div class="cards">
 <div class="card">
-<h3>اخبار و اطلاعیه‌ها</h3>
-<p>آخرین اخبار و برنامه‌های انجمن</p>
+<h3>اطلاعیه‌های انجمن</h3>
+<p>اطلاع‌رسانی برنامه‌ها و رویدادهای انجمن</p>
 </div>
+<div class="card">
+<h3>اخبار حسابداری</h3>
+<p>تازه‌ترین مطالب و رویدادهای حوزه حسابداری</p>
+</div>
+</div>
+
+<h2 class="section-title" id="activities">فعالیت‌های انجمن</h2>
+<div class="cards">
 <div class="card">
 <h3>دوره‌های آموزشی</h3>
 <p>کارگاه‌ها و دوره‌های تخصصی حسابداری</p>
 </div>
 <div class="card">
 <h3>گزارش فعالیت‌ها</h3>
-<p>گزارش تصویری و عملکرد انجمن</p>
+<p>گزارش تصویری برنامه‌ها و نشست‌ها</p>
+</div>
+<div class="card">
+<h3>فعالیت‌های علمی</h3>
+<p>برنامه‌ها و دستاوردهای دانشجویی</p>
 </div>
 </div>
 </div>
 
 <footer id="contact">
-<p>انجمن علمی حسابداری دانشگاه ملی مهارت – واحد تبریز</p>
+<p>انجمن علمی حسابداری</p>
+<p>دانشگاه ملی مهارت – واحد استانی آذربایجان شرقی</p>
 <p>تمامی حقوق محفوظ است.</p>
 </footer>
 
